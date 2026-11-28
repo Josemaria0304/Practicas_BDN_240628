@@ -15,4 +15,5 @@ Periodo: Septiembre - Diciembre 2026
 | 3 | Examen Unidad 1 | Examen Práctico: Instalación de PostgreSQL y MySQL en un VPS | Instalar, configurar, desplegar y simular datos en los servicios de bases de datos relacionales remotas | 100 | 🟢 Concluida |
 | 4 | [Práctica 04](https://josemaria0304.github.io/Practicas_BDN_240628/Practica04/diagrama_er_db_test.html) | Manipulación de Datos en Conexiones Remotas a Bases de Datos Relacionales | Crear procedimientos almacenados, funciones, tablas derivadas e importación de datos en el contexto de E-Commerce | 100 | 🟢 Concluida |
 | 5 | [Examen Unidad 2](Manual_VPS_BDs_NoSQL/readme.md) | Examen Práctico: Instalación de MongoDB (NoSQL) y configuración en el VPS | Instalar y configurar MongoDB en el VPS | 100 | 🟢 Concluida |
+| 6 | CONGRESO NEXT 2026 | Linea del Tiempo del Congreso Next | Crear una linea del tiempo con Prompts en html, con evidencias. | ? | 🟢 Concluida |
 
