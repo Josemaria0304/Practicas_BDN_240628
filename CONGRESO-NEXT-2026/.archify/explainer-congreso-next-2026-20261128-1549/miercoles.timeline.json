@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "diagram_type": "timeline",
+  "meta": {
+    "title": "Miércoles 25 de noviembre · Congreso NEXT 2026",
+    "subtitle": "6 actividades · todas con asistencia",
+    "evidence": "observed",
+    "timezone": "America/Mexico_City",
+    "locale": "es",
+    "visual_preset": "signal-flow",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "layout": {
+    "width": 1200,
+    "breaks": "none"
+  },
+  "lanes": [
+    {
+      "id": "centro",
+      "label": "Centro Cultural Xicotepec"
+    }
+  ],
+  "events": [
+    {
+      "id": "e08",
+      "at": "2026-11-25T09:00:00-06:00",
+      "title": "Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales",
+      "detail": "Ponente: Dr. Juan Carlos González Islas · Lugar: Centro Cultural Xicotepec · Asistí",
+      "lane": "centro",
+      "kind": "default",
+      "emphasis": true
+    },
+    {
+      "id": "e09",
+      "at": "2026-11-25T09:50:00-06:00",
+      "title": "Estado Actual de la Inteligencia Artificial",
+      "detail": "Ponente: Dr. Felix Agustín Castro Espinoza · Lugar: Centro Cultural Xicotepec · Asistí",
+      "lane": "centro",
+      "kind": "default",
+      "emphasis": true
+    },
+    {
+      "id": "e10",
+      "at": "2026-11-25T10:40:00-06:00",
+      "title": "Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial",
+      "detail": "Ponente: Ing. Sergio Cruz Molina · Lugar: Centro Cultural Xicotepec · Asistí",
+      "lane": "centro",
+      "kind": "default",
+      "emphasis": true
+    },
+    {
+      "id": "e11",
+      "at": "2026-11-25T12:00:00-06:00",
+      "title": "Machine Learning: aplicaciones en la salud",
+      "detail": "Ponente: Dra. Abril Valeria Uriarte Arcia · Lugar: Centro Cultural Xicotepec · Asistí",
+      "lane": "centro",
+      "kind": "default",
+      "emphasis": true
+    },
+    {
+      "id": "e12",
+      "at": "2026-11-25T12:50:00-06:00",
+      "title": "La transición hacia el diagnóstico médico aumentado por IA",
+      "detail": "Ponente: Dr. Antonio Alarcón Paredes · Lugar: Centro Cultural Xicotepec · Asistí",
+      "lane": "centro",
+      "kind": "default",
+      "emphasis": true
+    },
+    {
+      "id": "e13",
+      "at": "2026-11-25T13:40:00-06:00",
+      "title": "Descifrando el sueño: El impacto de la Inteligencia Artificial en la Apnea Obstructiva",
+      "detail": "Ponente: Dr. Elías Jesús Ventura Molina · Lugar: Centro Cultural Xicotepec · Asistí",
+      "lane": "centro",
+      "kind": "default",
+      "emphasis": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "62f87ffb-d62d-49da-94e5-d2631ad0d1f3",
+  "status": "current",
+  "command": "deliver",
+  "type": "timeline",
+  "input": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\timeline-congreso-next-2026-20261128-1513\\candidate.json",
+  "output": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\timeline-congreso-next-2026-20261128-1513\\congreso-next-2026-timeline.html",
+  "specification": {
+    "sha256": "4437f1ea6cb716ccca723e080e50823a6c2d7424a5e655d34e14ea1af6aa4c97",
+    "bytes": 8750
+  },
+  "artifact": {
+    "sha256": "1a6e7db06d6f2642ab03691ca2d72e00852efb723fbe0bd3cc6dbb0d326382c2",
+    "bytes": 983509
+  }
+}
