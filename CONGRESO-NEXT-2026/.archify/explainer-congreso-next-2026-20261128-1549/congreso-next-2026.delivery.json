@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "341ef80c-d271-45df-8b92-3e13564c3364",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\candidate.archify.md",
+  "output": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\congreso-next-2026.html",
+  "specification": {
+    "sha256": "c311076da0d42a4383264bb1c6a1f570856864781e51caab49e254470ec26b09",
+    "bytes": 8239
+  },
+  "artifact": {
+    "sha256": "5add1ea4269038da8b7a3a588bb91917650ebb45177c6d9a37fe0bfd71a7600b",
+    "bytes": 5490897
+  },
+  "explainer": {
+    "preparedSha256": "3befd5ac33035c18af2f70db306196e57397ed600ae49f8417bf02b68aa1f517",
+    "dependencies": [
+      {
+        "kind": "image",
+        "id": "foto-01",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\victor-giovanni-morales-trujillo.jpg",
+        "sha256": "506649d4451f9b1f65a6418634cf055245bd07364230a3bdb8421ff40cc1afc1",
+        "bytes": 16246
+      },
+      {
+        "kind": "image",
+        "id": "foto-02",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\yenny-villuendas-rey.jpg",
+        "sha256": "38a864ad01d6c56fb20c0e8b2cf6deb4f0d8f084dbfebf27306d76ce7794c6c3",
+        "bytes": 31856
+      },
+      {
+        "kind": "image",
+        "id": "foto-03",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\erika-vilches-gonzalez.jpg",
+        "sha256": "ba0f33e5b9aca3b9659e7ce855a31e0dad92b64b7303a7de22066ff074a8c235",
+        "bytes": 31633
+      },
+      {
+        "kind": "image",
+        "id": "foto-04",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\ricardo-luis-ignacio-sanchez.jpg",
+        "sha256": "53ef0c74a8f1a8ab4e81b02101ea4afdd4d5d6671c089d449bd47cba8e709dd4",
+        "bytes": 46890
+      },
+      {
+        "kind": "image",
+        "id": "foto-05",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\irving-jahir-ramirez-flores.jpg",
+        "sha256": "7ddd148e1ccc964a68a1619adf10bbbe21d27c693391753401ef7b5df40699e9",
+        "bytes": 27774
+      },
+      {
+        "kind": "image",
+        "id": "foto-06",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\alexander-agudelo-cardenas.jpg",
+        "sha256": "f80379af84245821aa4f9f4811e3aab095ab835524f718a56f62a754ad04b9ed",
+        "bytes": 23389
+      },
+      {
+        "kind": "image",
+        "id": "foto-07",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\lesly-katherin-herrera-riveros.jpg",
+        "sha256": "68b65a40bf329199872e7260c5ebc2c5561ea5150bfa5df5f85f85f936be8aff",
+        "bytes": 29191
+      },
+      {
+        "kind": "image",
+        "id": "foto-08",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\juan-carlos-gonzalez-islas.jpg",
+        "sha256": "ce78f1d25bee2f6f4d56b744eef013beb62f16b91e779023826aabb86c02cac6",
+        "bytes": 24962
+      },
+      {
+        "kind": "image",
+        "id": "foto-09",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\felix-agustin-castro-espinoza.jpg",
+        "sha256": "94542d9c5b5109fd65122e1d1820ee28d646788aa56bac3af849e1fa0f9fc90c",
+        "bytes": 29623
+      },
+      {
+        "kind": "image",
+        "id": "foto-10",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\sergio-cruz-molina.jpg",
+        "sha256": "d0a1ce6e0050e75cf4b31bf17115c021f178fbf697e9158da1c914e434115abc",
+        "bytes": 53866
+      },
+      {
+        "kind": "image",
+        "id": "foto-11",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\abril-valeria-uriarte-arcia.jpg",
+        "sha256": "274026f63a45cc1e78e0e01642d4e7b32650537c745f08377fc8ac89c5ede9c4",
+        "bytes": 13511
+      },
+      {
+        "kind": "image",
+        "id": "foto-12",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\antonio-alarcon-paredes.jpg",
+        "sha256": "32449b2c2467716a5ad08a65dd92c2b853bb6e3e983b3636356c58ebeaac8441",
+        "bytes": 41482
+      },
+      {
+        "kind": "image",
+        "id": "foto-13",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\elias-jesus-ventura-molina.jpg",
+        "sha256": "70b8ea300e25162435e9661f2e63082a8a1392a41adc8531dd2b3708082ad9c5",
+        "bytes": 32920
+      },
+      {
+        "kind": "image",
+        "id": "foto-14",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\adolfo-lazzari.jpg",
+        "sha256": "c053a77d218d39a4e43f4e29babc41fbec6ee2f25f2b534350dd000d9a13ae34",
+        "bytes": 38590
+      },
+      {
+        "kind": "image",
+        "id": "foto-16",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\duilio-jared-carrillo-gonzalez.jpg",
+        "sha256": "d96f9520b70e3fc79ab9c952c1c16f8c95c3ae11c162995fce49189d73f64234",
+        "bytes": 39456
+      },
+      {
+        "kind": "image",
+        "id": "foto-17",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\raul-eduardo-gonzalez-argote.jpg",
+        "sha256": "36d66b451fb8a2fdc403984f1742d8fb934c23c5369f68b1679b71c16887baf6",
+        "bytes": 27280
+      },
+      {
+        "kind": "image",
+        "id": "foto-18",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\fernando-alberto-aguilar-cano.jpg",
+        "sha256": "e44f46903f43ac9b328ba763ff28115f007b533445d13a818e6fa921753fb96a",
+        "bytes": 19579
+      },
+      {
+        "kind": "image",
+        "id": "foto-19",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\rodolfo-j-cuevas-cabrera.jpg",
+        "sha256": "5f146fde33a620e2238c5c14b459be503a353462f773b4cb6849fde1c4e3f7ec",
+        "bytes": 32164
+      },
+      {
+        "kind": "image",
+        "id": "foto-20",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\uriel-arturo-leal-romero.jpg",
+        "sha256": "f8600a75dd733797a8525ab626e29a57c76e5ed4ddcc75362d2770234bbd2f22",
+        "bytes": 36787
+      },
+      {
+        "kind": "image",
+        "id": "foto-21",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\edith-calva-pacheco.jpg",
+        "sha256": "e0f4e8cd9b8c72f68c28954dbd80eab0e04d10aad72368434153a149ca571c2a",
+        "bytes": 34381
+      },
+      {
+        "kind": "image",
+        "id": "foto-22",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\ponentes\\perla-salcedo-sanchez.jpg",
+        "sha256": "061e38c7918d457f2dad99fffd0ea03b705dc552f40a18ee9661c8f47b2b89b0",
+        "bytes": 29568
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "lunes-linea",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\lunes.timeline.json",
+        "relativePath": "lunes.timeline.json",
+        "sha256": "3acb09394a927a818612501da94d5cf7fdfdacbb1fbd360f79a9282cf63973b9",
+        "bytes": 2964
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "miercoles-linea",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\miercoles.timeline.json",
+        "relativePath": "miercoles.timeline.json",
+        "sha256": "bd2e3dea48e2d1da125a01cd92cb021fb357831ab22d3f734cdd7771ca8c1072",
+        "bytes": 2603
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "jueves-linea",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\jueves.timeline.json",
+        "relativePath": "jueves.timeline.json",
+        "sha256": "3f75fe526467b9d995eb65b0b7d153a81c4c49a52fb26b5fc3a0613479e0e3cf",
+        "bytes": 1322
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "viernes-linea",
+        "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\explainer-congreso-next-2026-20261128-1549\\viernes.timeline.json",
+        "relativePath": "viernes.timeline.json",
+        "sha256": "60ade19a2efe4f47d3c9a6cd0b748501ea82e464a453a522203d1bb19c1107dd",
+        "bytes": 2735
+      }
+    ]
+  }
+}

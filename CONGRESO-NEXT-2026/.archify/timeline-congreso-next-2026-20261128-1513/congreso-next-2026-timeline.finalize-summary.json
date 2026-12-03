@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "timeline",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\timeline-congreso-next-2026-20261128-1513\\candidate.json",
+    "sha256": "4437f1ea6cb716ccca723e080e50823a6c2d7424a5e655d34e14ea1af6aa4c97",
+    "bytes": 8750
+  },
+  "artifact": {
+    "path": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\timeline-congreso-next-2026-20261128-1513\\congreso-next-2026-timeline.html",
+    "sha256": "1a6e7db06d6f2642ab03691ca2d72e00852efb723fbe0bd3cc6dbb0d326382c2",
+    "bytes": 983509
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\timeline-congreso-next-2026-20261128-1513\\congreso-next-2026-timeline.finalize.json",
+    "summaryReceipt": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\timeline-congreso-next-2026-20261128-1513\\congreso-next-2026-timeline.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\casti\\Documents\\7 A\\Practicas_BDN_240628\\CONGRESO-NEXT-2026\\.archify\\timeline-congreso-next-2026-20261128-1513\\congreso-next-2026-timeline.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-28T21:43:49.085Z",
+    "source": "network",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 9188,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}
