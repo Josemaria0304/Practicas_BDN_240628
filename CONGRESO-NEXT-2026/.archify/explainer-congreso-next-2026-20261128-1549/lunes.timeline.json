@@ -3,7 +3,7 @@
   "diagram_type": "timeline",
   "meta": {
     "title": "Lunes 23 de noviembre · Congreso NEXT 2026",
-    "subtitle": "7 actividades · todas con asistencia",
+    "subtitle": "8 actividades",
     "evidence": "observed",
     "timezone": "America/Mexico_City",
     "locale": "es",
@@ -28,7 +28,7 @@
       "id": "e01",
       "at": "2026-11-23T09:00:00-06:00",
       "title": "De las Palabras a la Inteligencia Artificial: PLN en Español",
-      "detail": "Ponente: Dr. Victor Giovanni Morales Trujillo · Lugar: Conferencia virtual · Asistí",
+      "detail": "Ponente: Dr. Victor Giovanni Morales Trujillo · Lugar: Conferencia virtual · Lingüística computacional que permite a las computadoras comprender, analizar y generar lenguaje humano. Sinceramente no sabia que Alan Turing había propuesto…",
       "lane": "virtual",
       "kind": "default",
       "emphasis": true
@@ -37,7 +37,7 @@
       "id": "e02",
       "at": "2026-11-23T10:00:00-06:00",
       "title": "Innovación digital con IA responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa",
-      "detail": "Ponente: Dra. Yenny Villuendas-Rey · Lugar: Conferencia virtual · Asistí",
+      "detail": "Ponente: Dra. Yenny Villuendas-Rey · Lugar: Conferencia virtual · La Dra. Villuendas explicó que una IA confiable necesita transparencia. Hay dos formas de lograrla: la interpretabilidad, cuando el modelo se entiende…",
       "lane": "virtual",
       "kind": "default",
       "emphasis": true
@@ -46,7 +46,7 @@
       "id": "e03",
       "at": "2026-11-23T11:00:00-06:00",
       "title": "No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás",
-      "detail": "Ponente: Mtra. Erika Vilches González · Lugar: Conferencia virtual · Asistí",
+      "detail": "Ponente: Mtra. Erika Vilches González · Lugar: Conferencia virtual · Esta creo que fue una de las mas interesantes, ya que la IA si sirve para ser código y todo eso. Pero es mas recomendable utilizarlo como herramienta de apoyo.…",
       "lane": "virtual",
       "kind": "default",
       "emphasis": true
@@ -55,34 +55,43 @@
       "id": "e04",
       "at": "2026-11-23T13:00:00-06:00",
       "title": "Hackeando Mentes: La ingeniería social y su impacto en México",
-      "detail": "Ponente: MGTI Ricardo Luis Ignacio Sánchez · Lugar: Conferencia virtual · Asistí",
+      "detail": "Ponente: MGTI Ricardo Luis Ignacio Sánchez · Lugar: Conferencia virtual · Esto nos enseño mucho sobre los fraudes, como la gente usan estos métodos para llegar a tus datos personales. Y como lo hacen.",
       "lane": "virtual",
       "kind": "default",
       "emphasis": true
     },
     {
       "id": "e05",
-      "at": "2026-11-23T15:00:00-06:00",
-      "title": "IA en entornos de desarrollo reales",
-      "detail": "Ponente: I.S.C. Irving Jahir Ramírez Flores · Lugar: Conferencia virtual · Asistí",
+      "at": "2026-11-23T14:08:00-06:00",
+      "title": "Ask Me Anything: Pregunta lo que quieras a un Ex-Googler y emprendedor en IA Responsable",
+      "detail": "Ponente: Dr. Héctor Manuel Pérez Urbina · Lugar: Conferencia virtual · Conocer todo el detrás de su trabajo y cómo se puede utilizar la IA de una manera más responsable. Me gustó.",
       "lane": "virtual",
-      "kind": "default",
+      "kind": "change",
       "emphasis": true
     },
     {
       "id": "e06",
-      "at": "2026-11-23T16:00:00-06:00",
-      "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
-      "detail": "Ponente: Mtro. Alexander Agudelo Cardenas · Lugar: Conferencia virtual · Asistí",
+      "at": "2026-11-23T15:00:00-06:00",
+      "title": "IA en entornos de desarrollo reales",
+      "detail": "Ponente: I.S.C. Irving Jahir Ramírez Flores · Lugar: Conferencia virtual · Tal vez la IA haga el código, pero es mas funcional como apoyo que otra cosa. Unas de las recomendaciones que dejo claro es aprender Ingles, ya que es muy útil…",
       "lane": "virtual",
       "kind": "default",
       "emphasis": true
     },
     {
       "id": "e07",
+      "at": "2026-11-23T16:00:00-06:00",
+      "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
+      "detail": "Ponente: Mtro. Alexander Agudelo Cardenas · Lugar: Conferencia virtual · El Mtro. Agudelo habló de cómo un robot móvil puede navegar combinando órdenes en lenguaje natural con aprendizaje por demostración, es decir, aprendiendo de…",
+      "lane": "virtual",
+      "kind": "default",
+      "emphasis": true
+    },
+    {
+      "id": "e08",
       "at": "2026-11-23T17:00:00-06:00",
       "title": "Análisis de datos para la toma de decisiones estratégicas",
-      "detail": "Ponente: Dra. Lesly Katherin Herrera Riveros · Lugar: Conferencia virtual · Asistí",
+      "detail": "Ponente: Dra. Lesly Katherin Herrera Riveros · Lugar: Conferencia virtual · Aquí fue uno de los temas de nuestra carrera, como va cambiando constantemente. Y como los analistas de datos son muy importantes en este tipo de trabajos.",
       "lane": "virtual",
       "kind": "default",
       "emphasis": true

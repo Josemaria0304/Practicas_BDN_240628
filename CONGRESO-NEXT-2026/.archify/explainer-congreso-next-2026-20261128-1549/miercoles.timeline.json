@@ -3,7 +3,7 @@
   "diagram_type": "timeline",
   "meta": {
     "title": "Miércoles 25 de noviembre · Congreso NEXT 2026",
-    "subtitle": "6 actividades · todas con asistencia",
+    "subtitle": "5 actividades",
     "evidence": "observed",
     "timezone": "America/Mexico_City",
     "locale": "es",
@@ -25,55 +25,46 @@
   ],
   "events": [
     {
-      "id": "e08",
+      "id": "e09",
       "at": "2026-11-25T09:00:00-06:00",
       "title": "Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales",
-      "detail": "Ponente: Dr. Juan Carlos González Islas · Lugar: Centro Cultural Xicotepec · Asistí",
-      "lane": "centro",
-      "kind": "default",
-      "emphasis": true
-    },
-    {
-      "id": "e09",
-      "at": "2026-11-25T09:50:00-06:00",
-      "title": "Estado Actual de la Inteligencia Artificial",
-      "detail": "Ponente: Dr. Felix Agustín Castro Espinoza · Lugar: Centro Cultural Xicotepec · Asistí",
+      "detail": "Ponente: Dr. Juan Carlos González Islas · Lugar: Centro Cultural Xicotepec · Estuvo muy buena esta practica, como te enseñaban los modelos dependiendo la enfermedad que padezcan y como lo comparaban con una animación hecho con códigos…",
       "lane": "centro",
       "kind": "default",
       "emphasis": true
     },
     {
       "id": "e10",
-      "at": "2026-11-25T10:40:00-06:00",
-      "title": "Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial",
-      "detail": "Ponente: Ing. Sergio Cruz Molina · Lugar: Centro Cultural Xicotepec · Asistí",
+      "at": "2026-11-25T09:50:00-06:00",
+      "title": "Estado Actual de la Inteligencia Artificial",
+      "detail": "Ponente: Dr. Felix Agustín Castro Espinoza · Lugar: Centro Cultural Xicotepec · Es una de las Herramientas con mas apoyo y que sin duda apoyan a nuestra carrera.",
       "lane": "centro",
       "kind": "default",
       "emphasis": true
     },
     {
       "id": "e11",
-      "at": "2026-11-25T12:00:00-06:00",
-      "title": "Machine Learning: aplicaciones en la salud",
-      "detail": "Ponente: Dra. Abril Valeria Uriarte Arcia · Lugar: Centro Cultural Xicotepec · Asistí",
+      "at": "2026-11-25T10:40:00-06:00",
+      "title": "Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial",
+      "detail": "Ponente: Ing. Sergio Cruz Molina · Lugar: Centro Cultural Xicotepec · Creo que sinceramente estuvo muy bueno esta practica, ya que nos enseño un poco de como se podrían implementar estas tecnologías a estas.",
       "lane": "centro",
       "kind": "default",
       "emphasis": true
     },
     {
       "id": "e12",
-      "at": "2026-11-25T12:50:00-06:00",
-      "title": "La transición hacia el diagnóstico médico aumentado por IA",
-      "detail": "Ponente: Dr. Antonio Alarcón Paredes · Lugar: Centro Cultural Xicotepec · Asistí",
+      "at": "2026-11-25T12:00:00-06:00",
+      "title": "Machine Learning: aplicaciones en la salud",
+      "detail": "Ponente: Dra. Abril Valeria Uriarte Arcia · Lugar: Centro Cultural Xicotepec",
       "lane": "centro",
       "kind": "default",
       "emphasis": true
     },
     {
       "id": "e13",
-      "at": "2026-11-25T13:40:00-06:00",
-      "title": "Descifrando el sueño: El impacto de la Inteligencia Artificial en la Apnea Obstructiva",
-      "detail": "Ponente: Dr. Elías Jesús Ventura Molina · Lugar: Centro Cultural Xicotepec · Asistí",
+      "at": "2026-11-25T12:50:00-06:00",
+      "title": "La transición hacia el diagnóstico médico aumentado por IA",
+      "detail": "Ponente: Dr. Antonio Alarcón Paredes · Lugar: Centro Cultural Xicotepec · Estuvo bastante interesante, saber que por medio de una IA pueda detectar posibles enfermedades antes de que ocurran. Creo que recuerdo que mostraron una…",
       "lane": "centro",
       "kind": "default",
       "emphasis": true

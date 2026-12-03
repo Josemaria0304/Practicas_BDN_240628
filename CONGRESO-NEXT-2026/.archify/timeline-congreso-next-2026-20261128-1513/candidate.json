@@ -3,12 +3,13 @@
   "diagram_type": "timeline",
   "meta": {
     "title": "Congreso NEXT 2026 · UTXJ — Línea del tiempo de conferencias",
-    "subtitle": "23 al 27 de noviembre de 2026 · 22 actividades del boleto de Jose Maria Castillo Aparicio (240628). Verde: asistencia registrada; rojo: inasistencia, retardo o entrada cerrada.",
-    "output": "congreso-next-2026-timeline.html",
+    "subtitle": "23 al 27 de noviembre de 2026 · 22 actividades de Jose Maria Castillo Aparicio (240628), con notas.",
+    "output": ".archify/timeline-congreso-next-2026-20261128-1513/congreso-next-2026-timeline.html",
     "evidence": "observed",
     "timezone": "America/Mexico_City",
     "locale": "es",
-    "quality_profile": "showcase"
+    "quality_profile": "showcase",
+    "visual_preset": "signal-flow"
   },
   "layout": {
     "width": 1600,
@@ -37,177 +38,177 @@
       "id": "c01",
       "at": "2026-11-23T09:00:00-06:00",
       "title": "De las Palabras a la Inteligencia Artificial: PLN en Español",
-      "detail": "Conferencia magistral · Ponente: Dr. Victor Giovanni Morales Trujillo · Lugar: Conferencia virtual · Estado: Entrada cerrada (sin registro)",
+      "detail": "Conferencia magistral · Ponente: Dr. Victor Giovanni Morales Trujillo · Lugar: Conferencia virtual · Notas: Lingüística computacional que permite a las computadoras comprender, analizar y generar lenguaje humano. Sinceramente no sabia que Alan Turing había propuesto esa idea.",
       "lane": "virtual",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c02",
       "at": "2026-11-23T10:00:00-06:00",
       "title": "Innovación digital con IA responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa",
-      "detail": "Conferencia magistral · Ponente: Dra. Yenny Villuendas-Rey · Lugar: Conferencia virtual · Estado: Entrada y salida registradas",
+      "detail": "Conferencia magistral · Ponente: Dra. Yenny Villuendas-Rey · Lugar: Conferencia virtual · Notas: La Dra. Villuendas explicó que una IA confiable necesita transparencia. Hay dos formas de lograrla: la interpretabilidad, cuando el modelo se entiende directamente (por ejemplo, un árbol de decisión…",
       "lane": "virtual",
-      "kind": "recovery"
+      "kind": "default"
     },
     {
       "id": "c03",
       "at": "2026-11-23T11:00:00-06:00",
       "title": "No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás",
-      "detail": "Conferencia magistral · Ponente: Mtra. Erika Vilches González · Lugar: Conferencia virtual · Estado: Entrada y salida registradas",
+      "detail": "Conferencia magistral · Ponente: Mtra. Erika Vilches González · Lugar: Conferencia virtual · Notas: Esta creo que fue una de las mas interesantes, ya que la IA si sirve para ser código y todo eso. Pero es mas recomendable utilizarlo como herramienta de apoyo. Para testeo, correcion de errores etc.…",
       "lane": "virtual",
-      "kind": "recovery"
+      "kind": "default"
     },
     {
       "id": "c04",
       "at": "2026-11-23T13:00:00-06:00",
       "title": "Hackeando Mentes: La ingeniería social y su impacto en México",
-      "detail": "Conferencia magistral · Ponente: MGTI Ricardo Luis Ignacio Sánchez · Lugar: Conferencia virtual · Estado: Entrada y salida registradas",
+      "detail": "Conferencia magistral · Ponente: MGTI Ricardo Luis Ignacio Sánchez · Lugar: Conferencia virtual · Notas: Esto nos enseño mucho sobre los fraudes, como la gente usan estos métodos para llegar a tus datos personales. Y como lo hacen.",
       "lane": "virtual",
-      "kind": "recovery"
+      "kind": "default"
     },
     {
       "id": "c05",
-      "at": "2026-11-23T15:00:00-06:00",
-      "title": "IA en entornos de desarrollo reales",
-      "detail": "Conferencia magistral · Ponente: I.S.C. Irving Jahir Ramírez Flores · Lugar: Conferencia virtual · Estado: Entrada y salida registradas",
+      "at": "2026-11-23T14:08:00-06:00",
+      "title": "Ask Me Anything: Pregunta lo que quieras a un Ex-Googler y emprendedor en IA Responsable",
+      "detail": "Conferencia adicional · Ponente: Dr. Héctor Manuel Pérez Urbina · Lugar: Conferencia virtual · Notas: Conocer todo el detrás de su trabajo y cómo se puede utilizar la IA de una manera más responsable. Me gustó.",
       "lane": "virtual",
-      "kind": "recovery"
+      "kind": "change"
     },
     {
       "id": "c06",
-      "at": "2026-11-23T16:00:00-06:00",
-      "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
-      "detail": "Conferencia magistral · Ponente: Mtro. Alexander Agudelo Cardenas · Lugar: Conferencia virtual · Estado: Entrada cerrada (sin registro)",
+      "at": "2026-11-23T15:00:00-06:00",
+      "title": "IA en entornos de desarrollo reales",
+      "detail": "Conferencia magistral · Ponente: I.S.C. Irving Jahir Ramírez Flores · Lugar: Conferencia virtual · Notas: Tal vez la IA haga el código, pero es mas funcional como apoyo que otra cosa. Unas de las recomendaciones que dejo claro es aprender Ingles, ya que es muy útil para seguir con nuestra carrera.",
       "lane": "virtual",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c07",
-      "at": "2026-11-23T17:00:00-06:00",
-      "title": "Análisis de datos para la toma de decisiones estratégicas",
-      "detail": "Conferencia magistral · Ponente: Dra. Lesly Katherin Herrera Riveros · Lugar: Conferencia virtual · Estado: Entrada y salida registradas",
+      "at": "2026-11-23T16:00:00-06:00",
+      "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
+      "detail": "Conferencia magistral · Ponente: Mtro. Alexander Agudelo Cardenas · Lugar: Conferencia virtual · Notas: El Mtro. Agudelo habló de cómo un robot móvil puede navegar combinando órdenes en lenguaje natural con aprendizaje por demostración, es decir, aprendiendo de lo que una persona le enseña a hacer. En…",
       "lane": "virtual",
-      "kind": "recovery"
+      "kind": "default"
     },
     {
       "id": "c08",
-      "at": "2026-11-25T09:00:00-06:00",
-      "title": "Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales",
-      "detail": "Conferencia magistral · Ponente: Dr. Juan Carlos González Islas · Lugar: Centro Cultural Xicotepec · Estado: Asistencia registrada",
-      "lane": "centro",
-      "kind": "recovery"
+      "at": "2026-11-23T17:00:00-06:00",
+      "title": "Análisis de datos para la toma de decisiones estratégicas",
+      "detail": "Conferencia magistral · Ponente: Dra. Lesly Katherin Herrera Riveros · Lugar: Conferencia virtual · Notas: Aquí fue uno de los temas de nuestra carrera, como va cambiando constantemente. Y como los analistas de datos son muy importantes en este tipo de trabajos.",
+      "lane": "virtual",
+      "kind": "default"
     },
     {
       "id": "c09",
-      "at": "2026-11-25T09:50:00-06:00",
-      "title": "Estado Actual de la Inteligencia Artificial",
-      "detail": "Conferencia magistral · Ponente: Dr. Felix Agustín Castro Espinoza · Lugar: Centro Cultural Xicotepec · Estado: Inasistencia / retardo",
+      "at": "2026-11-25T09:00:00-06:00",
+      "title": "Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales",
+      "detail": "Conferencia magistral · Ponente: Dr. Juan Carlos González Islas · Lugar: Centro Cultural Xicotepec · Notas: Estuvo muy buena esta practica, como te enseñaban los modelos dependiendo la enfermedad que padezcan y como lo comparaban con una animación hecho con códigos (si no estoy mal), con un modelo de una…",
       "lane": "centro",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c10",
-      "at": "2026-11-25T10:40:00-06:00",
-      "title": "Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial",
-      "detail": "Conferencia magistral · Ponente: Ing. Sergio Cruz Molina · Lugar: Centro Cultural Xicotepec · Estado: Inasistencia / retardo",
+      "at": "2026-11-25T09:50:00-06:00",
+      "title": "Estado Actual de la Inteligencia Artificial",
+      "detail": "Conferencia magistral · Ponente: Dr. Felix Agustín Castro Espinoza · Lugar: Centro Cultural Xicotepec · Notas: Es una de las Herramientas con mas apoyo y que sin duda apoyan a nuestra carrera.",
       "lane": "centro",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c11",
-      "at": "2026-11-25T12:00:00-06:00",
-      "title": "Machine Learning: aplicaciones en la salud",
-      "detail": "Conferencia magistral · Ponente: Dra. Abril Valeria Uriarte Arcia · Lugar: Centro Cultural Xicotepec · Estado: Inasistencia / retardo",
+      "at": "2026-11-25T10:40:00-06:00",
+      "title": "Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial",
+      "detail": "Conferencia magistral · Ponente: Ing. Sergio Cruz Molina · Lugar: Centro Cultural Xicotepec · Notas: Creo que sinceramente estuvo muy bueno esta practica, ya que nos enseño un poco de como se podrían implementar estas tecnologías a estas.",
       "lane": "centro",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c12",
-      "at": "2026-11-25T12:50:00-06:00",
-      "title": "La transición hacia el diagnóstico médico aumentado por IA",
-      "detail": "Conferencia magistral · Ponente: Dr. Antonio Alarcón Paredes · Lugar: Centro Cultural Xicotepec · Estado: Inasistencia / retardo",
+      "at": "2026-11-25T12:00:00-06:00",
+      "title": "Machine Learning: aplicaciones en la salud",
+      "detail": "Conferencia magistral · Ponente: Dra. Abril Valeria Uriarte Arcia · Lugar: Centro Cultural Xicotepec",
       "lane": "centro",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c13",
-      "at": "2026-11-25T13:40:00-06:00",
-      "title": "Descifrando el sueño: El impacto de la Inteligencia Artificial en la Apnea Obstructiva",
-      "detail": "Conferencia magistral · Ponente: Dr. Elías Jesús Ventura Molina · Lugar: Centro Cultural Xicotepec · Estado: Asistencia registrada",
+      "at": "2026-11-25T12:50:00-06:00",
+      "title": "La transición hacia el diagnóstico médico aumentado por IA",
+      "detail": "Conferencia magistral · Ponente: Dr. Antonio Alarcón Paredes · Lugar: Centro Cultural Xicotepec · Notas: Estuvo bastante interesante, saber que por medio de una IA pueda detectar posibles enfermedades antes de que ocurran. Creo que recuerdo que mostraron una radiografia de como era un antes y después.…",
       "lane": "centro",
-      "kind": "recovery"
+      "kind": "default"
     },
     {
       "id": "c14",
       "at": "2026-11-26T09:00:00-06:00",
       "title": "Construyendo tu ventaja desde cero",
-      "detail": "Conferencia magistral · Ponente: Adolfo Lazzari · Lugar: Cancha techada de la UTXJ · Estado: Asistencia registrada",
+      "detail": "Conferencia magistral · Ponente: Adolfo Lazzari · Lugar: Cancha techada de la UTXJ · Notas: Una Practica que hay que buscar oportunidades, como se podría ayudar o vender. Dando un ejemplo de su canal",
       "lane": "cancha",
-      "kind": "recovery"
+      "kind": "default"
     },
     {
       "id": "c15",
       "at": "2026-11-26T14:00:00-06:00",
-      "title": "TALLER · Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real, caso de uso OrbitaKids",
-      "detail": "Taller · Ponente: Ing. René Jesús Nochebuena Guerrero · Lugar: Laboratorio de cómputo 1 - TI · Estado: Asistencia registrada",
+      "title": "Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real, caso de uso OrbitaKids",
+      "detail": "Taller · Ponente: Ing. René Jesús Nochebuena Guerrero · Lugar: Laboratorio de cómputo 1 - TI · Notas: El taller aporto mucho, ya que nos enseño a como hacer pruebas de los diferentes funcionamientos, lo cual puede ayudar a nuestro proyecto para testear las funciones. Ademas de que se puede grabar una…",
       "lane": "lab",
-      "kind": "recovery"
+      "kind": "action"
     },
     {
       "id": "c16",
       "at": "2026-11-27T09:00:00-06:00",
       "title": "EL FRENÓN",
-      "detail": "Conferencia magistral · Ponente: Duilio Jared Carrillo González · Lugar: Cancha techada de la UTXJ · Estado: Asistencia registrada",
+      "detail": "Conferencia magistral · Ponente: Duilio Jared Carrillo González · Lugar: Cancha techada de la UTXJ · Notas: Aquí fue una practica de motivación, los retos que tuvo que enfrentar y como aunque todo se vea mal, siempre hay que levantarnos.",
       "lane": "cancha",
-      "kind": "recovery"
+      "kind": "default"
     },
     {
       "id": "c17",
       "at": "2026-11-27T10:30:00-06:00",
       "title": "IA- ¿tú sabes?",
-      "detail": "Conferencia magistral · Ponente: L.S.C.A. Raúl Eduardo González Argote · Lugar: Cancha techada de la UTXJ · Estado: Inasistencia / retardo",
+      "detail": "Conferencia magistral · Ponente: L.S.C.A. Raúl Eduardo González Argote · Lugar: Cancha techada de la UTXJ · Notas: Empezó con la historia: en 1949 Edmund C. Berkeley escribió \"Giant Brains, or Machines That Think\" y se preguntó qué partes del pensamiento se pueden convertir en operaciones de una máquina. Para él,…",
       "lane": "cancha",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c18",
       "at": "2026-11-27T11:10:00-06:00",
       "title": "Copilotos en el Aula: Código, Algoritmos y el Futuro de la Educación con IA",
-      "detail": "Conferencia magistral · Ponente: Ing. Fernando Alberto Aguilar Cano · Lugar: Cancha techada de la UTXJ · Estado: Inasistencia / retardo",
+      "detail": "Conferencia magistral · Ponente: Ing. Fernando Alberto Aguilar Cano · Lugar: Cancha techada de la UTXJ · Notas: La pregunta central fue si estamos aprendiendo a resolver problemas o solo a obtener respuestas. Los fundamentos no son negociables: lógica, algoritmos, estructuras de datos y programación; encima va…",
       "lane": "cancha",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c19",
       "at": "2026-11-27T12:45:00-06:00",
       "title": "¿De qué escuela vienes?",
-      "detail": "Conferencia magistral · Ponente: I.T.I.C. Rodolfo J. Cuevas Cabrera · Lugar: Cancha techada de la UTXJ · Estado: Asistencia registrada",
+      "detail": "Conferencia magistral · Ponente: I.T.I.C. Rodolfo J. Cuevas Cabrera · Lugar: Cancha techada de la UTXJ · Notas: Fue una práctica de motivación y nos habló de cómo fue su trayecto, sinceramente me encanto, es como",
       "lane": "cancha",
-      "kind": "recovery"
+      "kind": "default"
     },
     {
       "id": "c20",
       "at": "2026-11-27T13:30:00-06:00",
       "title": "Del Código al Dato: Construyendo la Tecnología del Futuro",
-      "detail": "Conferencia magistral · Ponente: Ing. Uriel Arturo Leal Romero · Lugar: Cancha techada de la UTXJ · Estado: Inasistencia / retardo",
+      "detail": "Conferencia magistral · Ponente: Ing. Uriel Arturo Leal Romero · Lugar: Cancha techada de la UTXJ · Notas: Mostró la arquitectura de una aplicación moderna: frontend (web o móvil), API o backend con las reglas de negocio, base de datos con las transacciones y eventos para la comunicación asíncrona. El…",
       "lane": "cancha",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c21",
       "at": "2026-11-27T14:15:00-06:00",
       "title": "Más Allá del Producto: Personas, Procesos e Innovación",
-      "detail": "Conferencia magistral · Ponente: I.T.I.C. Edith Calva Pacheco · Lugar: Cancha techada de la UTXJ · Estado: Inasistencia / retardo",
+      "detail": "Conferencia magistral · Ponente: I.T.I.C. Edith Calva Pacheco · Lugar: Cancha techada de la UTXJ · Notas: Dio cuatro ideas para construir productos de valor: necesidades y producto, estrategia y decisiones, equipos y liderazgo, e innovación y carrera. Lo más importante fue identificar el problema antes…",
       "lane": "cancha",
-      "kind": "alert"
+      "kind": "default"
     },
     {
       "id": "c22",
       "at": "2026-11-27T15:00:00-06:00",
       "title": "Ecosistemas Digitales",
-      "detail": "Conferencia magistral · Ponente: M.B.A. Perla Salcedo Sánchez · Lugar: Cancha techada de la UTXJ · Estado: Asistencia registrada",
+      "detail": "Conferencia magistral · Ponente: M.B.A. Perla Salcedo Sánchez · Lugar: Cancha techada de la UTXJ · Notas: La M.B.A. Perla Salcedo habló de los ecosistemas digitales: sistemas, datos y servicios que no trabajan aislados sino conectados entre sí. Mostró cómo se arma un ecosistema conectado con la…",
       "lane": "cancha",
-      "kind": "recovery"
+      "kind": "default"
     }
   ]
 }

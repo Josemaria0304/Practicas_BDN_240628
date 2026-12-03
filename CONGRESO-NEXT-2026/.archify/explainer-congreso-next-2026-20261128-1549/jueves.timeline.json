@@ -3,7 +3,7 @@
   "diagram_type": "timeline",
   "meta": {
     "title": "Jueves 26 de noviembre · Congreso NEXT 2026",
-    "subtitle": "2 actividades · todas con asistencia",
+    "subtitle": "2 actividades",
     "evidence": "observed",
     "timezone": "America/Mexico_City",
     "locale": "es",
@@ -32,7 +32,7 @@
       "id": "e14",
       "at": "2026-11-26T09:00:00-06:00",
       "title": "Construyendo tu ventaja desde cero",
-      "detail": "Ponente: Adolfo Lazzari · Lugar: Cancha techada de la UTXJ · Asistí",
+      "detail": "Ponente: Adolfo Lazzari · Lugar: Cancha techada de la UTXJ · Una Practica que hay que buscar oportunidades, como se podría ayudar o vender. Dando un ejemplo de su canal",
       "lane": "cancha",
       "kind": "default",
       "emphasis": true
@@ -40,8 +40,8 @@
     {
       "id": "e15",
       "at": "2026-11-26T14:00:00-06:00",
-      "title": "Taller: Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real, caso de uso OrbitaKids",
-      "detail": "Ponente: Ing. René Jesús Nochebuena Guerrero · Lugar: Laboratorio de cómputo 1 - TI · Asistí",
+      "title": "Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real, caso de uso OrbitaKids",
+      "detail": "Ponente: Ing. René Jesús Nochebuena Guerrero · Lugar: Laboratorio de cómputo 1 - TI · El taller aporto mucho, ya que nos enseño a como hacer pruebas de los diferentes funcionamientos, lo cual puede ayudar a nuestro proyecto para testear las…",
       "lane": "lab",
       "kind": "action",
       "emphasis": true
