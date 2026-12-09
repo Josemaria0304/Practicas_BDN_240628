@@ -1,0 +1,72 @@
+﻿coleccion,ruta_campo,descripcion,tipo_bson,obligatorio,valores_permitidos,referencia_sql,indice,ejemplo,embebido_o_referencia
+col_users_adress,_id,Identificador del documento,objectId,Sí,,,_id,675f1c2a9b1e4c0012a3b4c5,campo propio
+col_users_adress,user_id,Dueño del domicilio,number (entero ≥1),Sí,,tb_users.id (validado en la API antes de insertar),"ix_address_user_default (user_id, is_default)",10237,referencia
+col_users_adress,alias,Nombre del domicilio,string,Sí,2–30 caracteres,,,Casa,campo propio
+col_users_adress,street,Calle,string,Sí,3–120,,,Av. Juárez,campo propio
+col_users_adress,ext_number,Número exterior,string,Sí,1–10,,,120,campo propio
+col_users_adress,int_number,Número interior,string | null,No,≤10,,,null,campo propio
+col_users_adress,neighborhood,Colonia,string,Sí,2–80,,,Centro,campo propio
+col_users_adress,city,Ciudad,string,Sí,2–80,,,Xicotepec de Juárez,campo propio
+col_users_adress,state,Estado,string,Sí,Entidades de México (API),,,Puebla,campo propio
+col_users_adress,zip_code,Código postal,string,Sí,^[0-9]{5}$,,,73080,campo propio
+col_users_adress,country,País,string,Sí,"""México""",,,México,campo propio
+col_users_adress,phone,Teléfono,string,No,^[0-9]{10}$,,,7641234567,campo propio
+col_users_adress,references,Referencias de entrega,string,No,≤200,,,Portón negro,campo propio
+col_users_adress,is_default,Predeterminado,bool,Sí,true/false (uno por usuario),,,true,campo propio
+col_users_adress,created_at,Creación,date,Sí,,,,2026-12-05T20:39:13Z,campo propio
+col_users_adress,updated_at,Última modificación,date | null,No,,,,,campo propio
+col_users_adress,request_id,Solicitud API que lo creó/modificó,string | null,No,UUID,,,,campo propio
+col_users_adress,job_id,Lote de simulación,string | null,No,UUID,,ix_address_job,,campo propio
+col_products_reviews,_id,Identificador,objectId,Sí,,,,675f…,campo propio
+col_products_reviews,product_id,Producto reseñado,number (entero ≥1),Sí,,tb_products.id (validado),ix_reviews_product_rating; ux_reviews_user_product,583,referencia
+col_products_reviews,user_id,Autor (sale del JWT),number (entero ≥1),Sí,,tb_users.id,ux_reviews_user_product (único),10237,referencia
+col_products_reviews,rating,Calificación,number (entero),Sí,1–5,,,5,campo propio
+col_products_reviews,title,Título,string,No,3–100,,,Excelente,campo propio
+col_products_reviews,comment,Comentario,string,Sí,5–1000,,,Llegó rápido,campo propio
+col_products_reviews,verified_purchase,Compra verificada (pedido Delivered con el producto),bool,No,calculado por la API,,,true,campo propio
+col_products_reviews,order_id,Pedido que respalda la compra,number | null,No,,tbb_orders.id,,412,referencia
+col_products_reviews,helpful_votes,Votos útiles,number,No,≥0,,,0,campo propio
+col_products_reviews,created_at,Creación,date,Sí,,,,,campo propio
+col_products_reviews,updated_at,Modificación,date | null,No,,,,,campo propio
+col_products_reviews,request_id,Solicitud API,string | null,No,,,,,campo propio
+col_products_reviews,job_id,Lote de simulación,string | null,No,,,ix_reviews_job,,campo propio
+col_shipment_tracking,_id,Identificador,objectId,Sí,,,,,campo propio
+col_shipment_tracking,order_id,Pedido,number (entero ≥1),Sí,,tbb_orders.id (validado),ix_shipment_order; ix_shipment_order_package,412,referencia
+col_shipment_tracking,user_id,Comprador dueño del pedido,number (entero ≥1),Sí,,tbb_orders.user_id,,10237,referencia (copia para filtrar sin JOIN)
+col_shipment_tracking,carrier,Paquetería,string,Sí,"Estafeta, DHL, FedEx, Paquetexpress, Redpack",,,Estafeta,campo propio
+col_shipment_tracking,tracking_number,Número de guía,string,Sí,"^[A-Z0-9]{10,20}$ (único)",,ux_shipment_tracking_number,UTX000000412P1,campo propio
+col_shipment_tracking,package_no,Número de paquete dentro del pedido,number | null,No,≥1,,ix_shipment_order_package,1,campo propio
+col_shipment_tracking,products,Productos del paquete,array<number>,No,subconjunto de tbd_order_details,tbd_order_details.product_id,,"[583, 8661]",referencia
+col_shipment_tracking,status,Estado actual,string,Sí,"creado, en_transito, en_reparto, entregado, devuelto, cancelado",,ix_shipment_status_eta,en_transito,campo propio
+col_shipment_tracking,events,Historial de eventos (orden cronológico),array<object>,Sí,mínimo 1,,,"[{status, location, date}]",embebido
+col_shipment_tracking,events[].status,Estado del evento,string,Sí,mismos valores que status,,,creado,embebido
+col_shipment_tracking,events[].location,Lugar,string,Sí,2–120,,,"Puebla, Pue.",embebido
+col_shipment_tracking,events[].date,Fecha del evento,date,Sí,no anterior al evento previo,,,2026-12-05T20:40:00Z,embebido
+col_shipment_tracking,estimated_delivery,Entrega estimada,date,Sí,,,ix_shipment_status_eta,2026-12-10T00:00:00Z,campo propio
+col_shipment_tracking,delivered_at,Fecha de entrega,date | null,No,,,,,campo propio
+col_shipment_tracking,created_at,Creación,date,Sí,,,,,campo propio
+col_shipment_tracking,updated_at,Modificación,date,No,,,,,campo propio
+col_shipment_tracking,request_id,Solicitud API (correlación híbrida),string | null,No,,,,,campo propio
+col_shipment_tracking,job_id,Lote de simulación,string | null,No,,,ix_shipment_job,,campo propio
+col_logs,event_id,ID único del evento,string,Sí,UUID,,ux_logs_event_id,8d1…,campo propio
+col_logs,request_id,Correlación de la solicitud,string | null,No,UUID,,ix_logs_request,,campo propio
+col_logs,job_id,Lote de simulación,string | null,No,,,ix_logs_job,,campo propio
+col_logs,event_type,Tipo de evento,string,Sí,"request, data, access",,,request,campo propio
+col_logs,actor_id,Usuario de negocio,number | null,No,tb_users.id; null = anónimo,tb_users.id,ix_logs_actor_occurred,10237,campo propio
+col_logs,actor_role,Rol real al momento de la acción,string | null,No,7 roles,,ix_logs_role_op_occurred,buyer,campo propio
+col_logs,occurred_at,Fecha/hora UTC,date,Sí,,,ix_logs_occurred,2026-12-05T20:39:13Z,campo propio
+col_logs,ip,IP de origen validada,string | null,No,,,,201.141.x.x,campo propio
+col_logs,engine,Motor o capa,string,Sí,"mongodb, api, graphql, postgresql",,,api,campo propio
+col_logs,resource,Colección/tabla/recurso,string | null,No,,,,col_products_reviews,campo propio
+col_logs,record_id,Documento o registro afectado,string | null,No,,,,675f…,campo propio
+col_logs,operation,Operación,string,Sí,"CREATE, READ, UPDATE, DELETE, AUTH, ADMIN, SIMULATION",,ix_logs_role_op_occurred,UPDATE,campo propio
+col_logs,method,Método HTTP,string | null,No,,,,PATCH,campo propio
+col_logs,endpoint,Ruta,string | null,No,,,,/api/v1/products/{pid}/reviews/{id},campo propio
+col_logs,before,Estado anterior (redactado),object | null,No,sin contraseñas ni tokens,,,{rating: 5},embebido
+col_logs,after,Estado posterior (redactado),object | null,No,,,,{rating: 4},embebido
+col_logs,outcome,Resultado,string,Sí,"SUCCESS, DENIED, ERROR, PENDING",,ix_logs_outcome_occurred,SUCCESS,campo propio
+col_logs,http_status,Código HTTP,number | null,No,,,,200,campo propio
+col_logs,description,Descripción segura,string,Sí,≤1000,,,Reseña editada: rating,campo propio
+col_logs,source,Origen,string,Sí,"api, graphql, simulation, mongosh, reconciliation",,,api,campo propio
+col_logs,duration_ms,Duración,number | null,No,,,,12,campo propio
+col_logs,(formato Unidad 2),"fecha, operacion, usuario, rol, ip, coleccion, documento_id, descripcion, estado, datos_anteriores, datos_nuevos, origen",object,No,El validador acepta ambos formatos (anyOf); la API los normaliza,,,,

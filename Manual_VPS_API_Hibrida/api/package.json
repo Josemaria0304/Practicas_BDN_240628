@@ -1,0 +1,21 @@
+{
+  "name": "ecommerce-api-hibrida",
+  "version": "1.0.0",
+  "description": "API REST híbrida PostgreSQL + MongoDB del E-Commerce (Unidad 3, Optativa I: Bases de Datos en la Nube, UTXJ)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "openapi": "node src/export-openapi.js"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.2",
+    "express": "4.21.2",
+    "jsonwebtoken": "9.0.2",
+    "mongodb": "6.12.0",
+    "pg": "8.13.1",
+    "swagger-ui-express": "5.0.1",
+    "zod": "3.25.76"
+  }
+}
