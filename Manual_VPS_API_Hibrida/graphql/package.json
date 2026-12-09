@@ -1,0 +1,15 @@
+{
+  "name": "ecommerce-graphql",
+  "version": "2.0.0",
+  "description": "Servicio GraphQL del E-Commerce (Unidad 2, actualizado en Unidad 3 con JWT, roles y auditoría correlacionada)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "@apollo/server": "4.11.3",
+    "graphql": "16.10.0",
+    "jsonwebtoken": "9.0.2",
+    "mongodb": "6.12.0",
+    "pg": "8.13.1"
+  }
+}

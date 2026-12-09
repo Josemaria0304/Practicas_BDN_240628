@@ -1,0 +1,25 @@
+# Proxy inverso con HTTPS automático (Let's Encrypt) para la API REST, Swagger y GraphQL.
+# Requiere que el dominio apunte al VPS y que los puertos 80 y 443 estén libres.
+{$API_DOMAIN} {
+	encode gzip
+
+	# GraphQL conservado (Unidad 2): https://dominio/graphql
+	handle_path /graphql* {
+		reverse_proxy u2_graphql_240628:4000
+	}
+
+	# API REST, Swagger UI (/docs), OpenAPI (/openapi.json) y /health
+	handle {
+		reverse_proxy u3_api_240628:3000
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		-Server
+	}
+	log {
+		output stdout
+		format console
+	}
+}

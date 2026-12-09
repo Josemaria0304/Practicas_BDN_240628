@@ -1,0 +1,87 @@
+# Unidad 3 · se combina con el docker-compose.yml vigente de la Unidad 2 en el MISMO proyecto (nosql_240628).
+# En el .env:  COMPOSE_FILE=docker-compose.yml:docker-compose.u3.yml
+# Con eso, docker compose up/ps/logs usan los dos archivos automáticamente.
+#
+# Agrega: api (REST híbrida), caddy (HTTPS) y, opcional, cloudflared (túnel HTTPS alterno).
+# Ajusta graphql: mismo JWT que REST y cuenta graphql_ro de PostgreSQL.
+# Los servicios nuevos se conectan a la red existente y usan los nombres de contenedor como host.
+
+services:
+  api:
+    build: ./api
+    image: u3_api_240628:1.0.0
+    container_name: u3_api_240628
+    restart: unless-stopped
+    environment:
+      PG_URL: postgresql://api_rest:${API_PG_PASSWORD}@pg_240628:5432/${PG_DB}
+      MONGO_URL: mongodb://api_rest:${API_MONGO_PASSWORD}@u2_mongo_240628:27017/${MONGO_DB}?authSource=${MONGO_DB}
+      MONGO_DB: ${MONGO_DB}
+      JWT_SECRET: ${JWT_SECRET}
+      JWT_EXPIRES: ${JWT_EXPIRES:-2h}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL}
+      TRUST_PROXY: "uniquelocal"
+      SIM_MAX_PER_ENTITY: ${SIM_MAX_PER_ENTITY:-5000}
+      SIM_MAX_BATCH: ${SIM_MAX_BATCH:-1000}
+      PORT: "3000"
+    # Solo localhost: el acceso público es por HTTPS a través de Caddy
+    ports:
+      - "127.0.0.1:${API_PORT_LOCAL:-40636}:3000"
+    volumes:
+      - api_data:/app/data          # spool duradero de auditoría
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3000/health >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    networks: [stack]
+
+  graphql:
+    environment:
+      PG_URL: postgresql://graphql_ro:${GRAPHQL_PG_PASSWORD}@pg_240628:5432/${PG_DB}
+      JWT_SECRET: ${JWT_SECRET}
+      JWT_ISSUER: utxj-ecommerce-api
+
+  caddy:
+    image: caddy:2.8-alpine
+    container_name: u3_caddy_240628
+    restart: unless-stopped
+    environment:
+      API_DOMAIN: ${API_DOMAIN}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      api:
+        condition: service_healthy
+    networks: [stack]
+    profiles: ["https"]
+
+  # Alternativa si 80/443 no están disponibles: URL https://*.trycloudflare.com (cambia en cada reinicio)
+  cloudflared:
+    image: cloudflare/cloudflared:2024.12.2
+    container_name: u3_tunnel_240628
+    restart: unless-stopped
+    command: tunnel --no-autoupdate --url http://u3_api_240628:3000
+    depends_on:
+      api:
+        condition: service_healthy
+    networks: [stack]
+    profiles: ["tunnel"]
+
+networks:
+  stack:
+    external: true
+    name: nosql_240628_net
+
+volumes:
+  api_data:
+    name: u3_api_240628_data
+  caddy_data:
+    name: u3_caddy_240628_data
+  caddy_config:
+    name: u3_caddy_240628_config
