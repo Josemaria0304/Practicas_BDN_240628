@@ -31,7 +31,7 @@ function assertCanManage(ctx, target) {
 }
 
 route({
-  method: "post", path: "/users", tag: "Usuarios", success: 201, roles: ADMINS,
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **admin** o **superadmin** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. *Try it out* → cambia `email` y `nickname` por unos nuevos (si ya existen responde **409**) → *Execute* → **201**.\n4. Guarda el `id` de la respuesta: sirve para probar PATCH, cambio de rol y DELETE.\n\nSin token → **401**. Con buyer, seller o common → **403**.", method: "post", path: "/users", tag: "Usuarios", success: 201, roles: ADMINS,
   summary: "Crear usuario (flujo administrativo)",
   description: "admin puede crear seller, buyer, support y common; solo superadmin crea admin o superadmin.",
   body: z.object({
@@ -60,7 +60,7 @@ route({
 });
 
 route({
-  method: "get", path: "/users", tag: "Usuarios", roles: ["superadmin", "admin", "support"],
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **admin**, **superadmin** o **support** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. *Try it out* → por ejemplo `role` = `seller`, `limit` = `5`, `sort` = `email`, `order` = `desc` → *Execute* → **200** con `page`, `total` y `data`.\n\nCon buyer, seller o common → **403**.", paramExamples: { role: "seller", limit: 5 }, method: "get", path: "/users", tag: "Usuarios", roles: ["superadmin", "admin", "support"],
   summary: "Listar usuarios con filtros y paginación",
   description: "support solo ve usuarios activos y sin datos personales (teléfono, fecha de nacimiento).",
   query: pageQuery(["id", "email", "nickname", "creation_date"], {
@@ -87,7 +87,7 @@ route({
 });
 
 route({
-  method: "get", path: "/users/{id}", tag: "Usuarios", params: idParam,
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **de cualquier rol** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. En `id` pon **tu propio id** (aparece en `user.id` del login o en GET /auth/me) → *Execute* → **200**.\n4. Con buyer, pon el id de otro usuario → **404** (no se revela que existe). Con admin, superadmin o support puedes consultar cualquier id.", paramExamples: { id: 3 }, method: "get", path: "/users/{id}", tag: "Usuarios", params: idParam,
   summary: "Consultar un usuario", owner: "El propio usuario, o superadmin/admin/support. Usuario ajeno → 404.",
   errors: [404],
   audit: { engine: "postgresql", resource: "tb_users", operation: "READ" },
@@ -101,7 +101,7 @@ route({
 });
 
 route({
-  method: "patch", path: "/users/{id}", tag: "Usuarios", params: idParam,
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **de cualquier rol** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. En `id` pon **tu propio id** y en el cuerpo los campos a cambiar, por ejemplo `{ \"phone\": \"7641112233\" }` → *Execute* → **200**.\n4. Si agregas `\"role\"` al cuerpo → **422** (el rol no se cambia aquí). Con el id de otro usuario (sin ser admin) → **404**.", method: "patch", path: "/users/{id}", tag: "Usuarios", params: idParam,
   summary: "Actualizar perfil (campos permitidos)",
   description: "El propio usuario cambia nickname, datos personales y contraseña (con current_password). admin/superadmin además cambian status. El rol NO se cambia aquí (ver PATCH /users/{id}/role): si se envía role → 422.",
   owner: "El propio usuario o admin/superadmin (admin no toca cuentas admin/superadmin).",
@@ -145,7 +145,7 @@ route({
 });
 
 route({
-  method: "patch", path: "/users/{id}/role", tag: "Usuarios", params: idParam, roles: ADMINS,
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **admin** o **superadmin** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. En `id` pon el id del usuario que creaste con POST /users y en el cuerpo `{ \"role\": \"buyer\" }` → *Execute* → **200**.\n4. admin no puede asignar admin/superadmin ni modificar a un superadmin → **403**. Con common o buyer → **403**.", method: "patch", path: "/users/{id}/role", tag: "Usuarios", params: idParam, roles: ADMINS,
   summary: "Cambiar el rol de un usuario (gestión de roles)",
   description: "superadmin asigna cualquier rol. admin solo seller/buyer/support/common y no modifica admin/superadmin. Nadie cambia su propio rol. El JWT anterior del usuario deja de servir.",
   body: z.object({ role: z.enum(ROLES) }).strict().meta({ examples: [{ role: "seller" }] }),
@@ -164,7 +164,7 @@ route({
 });
 
 route({
-  method: "delete", path: "/users/{id}", tag: "Usuarios", params: idParam, roles: ADMINS,
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **admin** o **superadmin** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. En `id` pon el id del usuario de prueba que creaste con POST /users → *Execute* → **200** con `status: false` (baja lógica).\n4. No des de baja las cuentas `@prueba.utxj`: las usan las demás pruebas. Con support → **403**.", method: "delete", path: "/users/{id}", tag: "Usuarios", params: idParam, roles: ADMINS,
   summary: "Baja lógica de usuario (status = false)",
   description: "No se borra la fila: pedidos, pagos y bitácoras conservan la referencia. admin no da de baja admin/superadmin.",
   errors: [404],

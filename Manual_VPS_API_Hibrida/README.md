@@ -55,19 +55,43 @@ docker compose config --quiet && docker compose up -d --build
 docker compose ps && docker compose logs --tail=100 api
 ```
 
-## Identidades de prueba
+## Identidades de prueba y cómo ingresar
 
-| Rol | Correo | Contraseña |
-|---|---|---|
-| superadmin | superadmin@prueba.utxj | `<TEST_USERS_PASSWORD>_superadmin` |
-| admin | admin@prueba.utxj | `<TEST_USERS_PASSWORD>_admin` |
-| seller (dos cuentas) | seller@prueba.utxj · seller2@prueba.utxj | `_seller` · `_seller2` |
-| buyer (dos cuentas) | buyer@prueba.utxj · buyer2@prueba.utxj | `_buyer` · `_buyer2` |
-| support | support@prueba.utxj | `_support` |
-| common | common@prueba.utxj | `_common` |
-| not_registered | (sin token) | — |
+Cada rol tiene una cuenta de prueba. Correo: `<rol>@prueba.utxj` · contraseña: `1234_<rol>`.
 
-`TEST_USERS_PASSWORD` no está en el repositorio: se entrega por un canal seguro.
+| Rol | Correo | Contraseña | id |
+|---|---|---|---|
+| superadmin | superadmin@prueba.utxj | `1234_superadmin` | 10233 |
+| admin | admin@prueba.utxj | `1234_admin` | 10234 |
+| seller | seller@prueba.utxj | `1234_seller` | 10235 |
+| seller2 | seller2@prueba.utxj | `1234_seller2` | 10236 |
+| buyer | buyer@prueba.utxj | `1234_buyer` | 10237 |
+| buyer2 | buyer2@prueba.utxj | `1234_buyer2` | 10238 |
+| support | support@prueba.utxj | `1234_support` | 10239 |
+| common | common@prueba.utxj | `1234_common` | 10240 |
+| not_registered | (visitante, sin token) | — | — |
+
+`seller2` y `buyer2` sirven para probar el acceso a recursos ajenos (403/404).
+
+### Cómo ingresar en Swagger
+
+1. Abre https://srv2060502.hstgr.cloud/docs
+2. **Auth → POST /auth/login** → *Try it out* y escribe el correo y la contraseña del rol, por ejemplo:
+   ```json
+   { "email": "admin@prueba.utxj", "password": "1234_admin" }
+   ```
+3. *Execute* → **200**. Copia el valor de `token` (empieza con `eyJ`, sin comillas).
+4. Botón **Authorize** 🔒 (arriba) → pega el token → *Authorize* → *Close*.
+5. Ya puedes ejecutar los endpoints con ese rol. **GET /auth/me** muestra con qué cuenta estás.
+
+Para cambiar de rol: **Authorize → Logout**, vuelve a hacer login con otra cuenta y pega el nuevo token.
+
+- El token dura **2 horas**; si aparece **401**, vuelve a hacer login.
+- Cada endpoint indica en **Roles** quién puede usarlo y en **Cómo probar** qué valores poner.
+- **403** = el rol no tiene permiso · **404** = no existe o es de otro usuario · **409** = duplicado o cambio de estado no permitido · **422** = datos inválidos.
+- Para GraphQL usa el mismo token en el encabezado `Authorization: Bearer <token>`.
+
+> Estas cuentas existen solo para pruebas y no tienen datos reales. Al terminar la evaluación se recomienda cambiar sus contraseñas.
 
 ## Puntos clave
 
@@ -100,4 +124,4 @@ docker compose ps && docker compose logs --tail=100 api
 
 ## Seguridad del repositorio
 
-No se suben `.env`, contraseñas, JWT ni respaldos (ver `.gitignore`). Los scripts leen las contraseñas de variables de entorno: `TEST_USERS_PASSWORD`, `API_PG_PASSWORD`, `API_MONGO_PASSWORD`, `GRAPHQL_PG_PASSWORD` y `TEAM_PASSWORDS_JSON`.
+No se suben `.env`, JWT ni respaldos (ver `.gitignore`); las únicas contraseñas publicadas son las de las cuentas de prueba de esta guía. Los scripts leen las contraseñas de variables de entorno: `TEST_USERS_PASSWORD`, `API_PG_PASSWORD`, `API_MONGO_PASSWORD`, `GRAPHQL_PG_PASSWORD` y `TEAM_PASSWORDS_JSON`.

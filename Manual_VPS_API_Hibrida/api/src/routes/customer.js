@@ -240,7 +240,7 @@ async function addressWithComponents(id) {
 }
 
 route({
-  method: "get", path: "/users/{uid}/address-book", tag: "Usuarios", params: uidParam, roles: ["buyer", "common", ...ADMINS, "support"],
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **buyer** o **common** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. En `uid` pon **tu propio id** → *Execute* → **200** con tus direcciones y sus componentes.\n4. Con el `uid` de otro usuario → **404**. admin, superadmin y support pueden consultar cualquiera.", method: "get", path: "/users/{uid}/address-book", tag: "Usuarios", params: uidParam, roles: ["buyer", "common", ...ADMINS, "support"],
   summary: "Libreta de direcciones SQL con sus componentes",
   audit: { engine: "postgresql", resource: "tb_user_addresses", operation: "READ" },
   handler: async (ctx) => {
@@ -254,7 +254,7 @@ route({
 });
 
 route({
-  method: "post", path: "/users/{uid}/address-book", tag: "Usuarios", params: uidParam, roles: ["buyer", "common"], success: 201,
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **buyer** o **common** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. En `uid` pon **tu propio id** y deja el cuerpo de ejemplo (mínimo 3 componentes) → *Execute* → **201**.\n4. Guarda el `id` de la dirección para PATCH y DELETE.", method: "post", path: "/users/{uid}/address-book", tag: "Usuarios", params: uidParam, roles: ["buyer", "common"], success: 201,
   summary: "Agregar dirección con componentes (una transacción)",
   body: z.object({ ...addrBody, components: z.array(component).min(3).max(12) }).strict()
     .refine((b) => (b.latitude == null) === (b.longitude == null), "latitude y longitude van juntas")
@@ -281,7 +281,7 @@ route({
 });
 
 route({
-  method: "patch", path: "/users/{uid}/address-book/{id}", tag: "Usuarios", params: uidId, roles: ["buyer", "common"],
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **buyer** o **common** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. `uid` = tu id, `id` = la dirección creada con POST, cuerpo `{ \"address_label\": \"Trabajo\" }` → *Execute* → **200**.", method: "patch", path: "/users/{uid}/address-book/{id}", tag: "Usuarios", params: uidId, roles: ["buyer", "common"],
   summary: "Actualizar dirección SQL", body: z.object(addrBody).strict(), errors: [404],
   audit: { engine: "postgresql", resource: "tb_user_addresses", operation: "UPDATE" },
   handler: async (ctx) => {
@@ -301,7 +301,7 @@ route({
 });
 
 route({
-  method: "delete", path: "/users/{uid}/address-book/{id}", tag: "Usuarios", params: uidId, roles: ["buyer", "common", ...ADMINS],
+  howto: "1. Ejecuta **POST /auth/login** con una cuenta **buyer**, **common**, **admin** o **superadmin** y copia el valor de `token` (sin comillas).\n2. Pulsa **Authorize** (arriba), pega el token y pulsa *Authorize* → *Close*.\n3. `uid` = tu id, `id` = la dirección creada con POST → *Execute* → **200** (baja lógica de la dirección y sus componentes).", method: "delete", path: "/users/{uid}/address-book/{id}", tag: "Usuarios", params: uidId, roles: ["buyer", "common", ...ADMINS],
   summary: "Baja lógica de dirección SQL (y sus componentes)", errors: [404],
   audit: { engine: "postgresql", resource: "tb_user_addresses", operation: "DELETE" },
   handler: async (ctx) => {

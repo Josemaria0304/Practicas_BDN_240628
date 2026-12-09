@@ -146,9 +146,11 @@ export function buildOpenApi({ title, version, description, serverUrl, tags }) {
       tags: [d.tag],
       summary: d.summary,
       description: [d.description, `**Roles:** ${roles}`, d.owner ? `**Propiedad:** ${d.owner}` : null,
-        d.audit ? `**Auditoría:** ${d.audit.engine} · ${d.audit.resource}` : null].filter(Boolean).join("\n\n"),
+        d.audit ? `**Auditoría:** ${d.audit.engine} · ${d.audit.resource}` : null,
+        d.howto ? `**Cómo probar:**\n\n${d.howto}` : null].filter(Boolean).join("\n\n"),
       operationId: `${d.method}_${d.path.replace(/[{}]/g, "").replace(/[^a-zA-Z0-9]+/g, "_")}`,
-      parameters: [...paramList(d.params, "path"), ...paramList(d.query, "query"), ...paramList(d.headers, "header").map((p) => ({ ...p, required: false }))],
+      parameters: [...paramList(d.params, "path"), ...paramList(d.query, "query"), ...paramList(d.headers, "header").map((p) => ({ ...p, required: false }))]
+        .map((p) => (d.paramExamples && d.paramExamples[p.name] !== undefined ? { ...p, example: d.paramExamples[p.name] } : p)),
       responses: {}
     };
     if (d.auth === "required") op.security = [{ bearerAuth: [] }];
@@ -165,7 +167,16 @@ export function buildOpenApi({ title, version, description, serverUrl, tags }) {
     const errs = new Set([d.body || d.query ? 422 : null, d.params ? 400 : null, ...(d.errors || []), 503].filter(Boolean));
     if (d.auth === "required") { errs.add(401); if (d.roles) errs.add(403); }
     if (d.auth === "optional") errs.add(401);
-    for (const c of [...errs].sort()) op.responses[c] = { description: ERR_TEXT[c] || "Error", content: { "application/json": { schema: { $ref: "#/components/schemas/Error" } } } };
+    const ERR_EX = {
+      400: ["BAD_REQUEST", "Parámetro de ruta inválido"], 401: ["UNAUTHORIZED", "Falta el token o es inválido"],
+      403: ["FORBIDDEN", "El rol no tiene permiso para esta operación"], 404: ["NOT_FOUND", "El recurso no existe o no es tuyo"],
+      409: ["CONFLICT", "Registro duplicado o transición de estado no permitida"], 422: ["VALIDATION_ERROR", "Datos inválidos en el cuerpo"],
+      503: ["DEPENDENCY_UNAVAILABLE", "PostgreSQL o MongoDB no disponible"] };
+    for (const c of [...errs].sort()) {
+      const [code, msg] = ERR_EX[c] || ["INTERNAL_ERROR", "Error"];
+      op.responses[c] = { description: ERR_TEXT[c] || "Error", content: { "application/json": { schema: { $ref: "#/components/schemas/Error" },
+        example: { error: code, message: msg, request_id: "3fa85f64-5717-4562-b3fc-2c963f66afa6" } } } };
+    }
     op["x-roles"] = d.roles || (d.auth === "public" ? ["public"] : ["authenticated"]);
     (paths[d.path] ||= {})[d.method] = op;
   }
@@ -180,7 +191,7 @@ export function buildOpenApi({ title, version, description, serverUrl, tags }) {
       schemas: {
         Error: {
           type: "object",
-          properties: { error: { type: "string", example: "FORBIDDEN" }, message: { type: "string" }, details: {}, request_id: { type: "string", format: "uuid" } },
+          properties: { error: { type: "string", enum: ["BAD_REQUEST", "UNAUTHORIZED", "FORBIDDEN", "NOT_FOUND", "CONFLICT", "VALIDATION_ERROR", "DEPENDENCY_UNAVAILABLE", "INTERNAL_ERROR"] }, message: { type: "string" }, details: {}, request_id: { type: "string", format: "uuid" } },
           required: ["error", "message", "request_id"]
         }
       }

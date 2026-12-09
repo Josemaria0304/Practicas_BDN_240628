@@ -16,7 +16,7 @@ import "./routes/logs.js";
 
 const TAGS = [
   ["Auth", "Login JWT, registro público y perfil del token"],
-  ["Usuarios", "tb_users, tb_people, tb_user_addresses, tbd_address_components"],
+  ["Usuarios", "tb_users, tb_people, tb_user_addresses, tbd_address_components · Antes de probar: POST /auth/login → copia el token → Authorize"],
   ["Catálogo", "tb_products, tbc_categories, tbd_products_categories, tbd_users_offer_products"],
   ["Carrito y deseos", "tb_carts, tbd_carts_items, tbd_users_wishlist_proudcts"],
   ["Pedidos", "tbb_orders, tbd_order_details, tb_shipments (incluye operaciones híbridas)"],
